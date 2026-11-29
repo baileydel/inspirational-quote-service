@@ -10,7 +10,27 @@ const QUOTES_FILE = path.join(__dirname, 'quotes.json');
 // Reads quotes.json on every request. Each quote looks like {text, author, tags: []}
 function loadQuotes() {
     const raw = fs.readFileSync(QUOTES_FILE, 'utf8');
-    return JSON.parse(raw);
+    const quotes = JSON.parse(raw);
+
+    if (!Array.isArray(quotes)) {
+        throw new Error('quotes.json must be an Array of quotes')
+    }
+
+    // Skip quotes that are missing a field.
+    const valid = quotes.filter((quote) => {
+        return quote != null
+            && typeof quote.text === 'string'
+            && typeof quote.author === 'string'
+            && Array.isArray(quote.tags)
+    })
+
+    return valid.map((quote) => {
+        const tags = quote.tags
+            .filter((t) => typeof t === 'string' && t.trim() !== '')
+            .map((t) => t.trim().toLowerCase())
+
+        return { text: quote.text, author: quote.author, tags: [...new Set(tags)] }
+    })
 }
 
 // GET /quote?tag=motivation
@@ -24,9 +44,7 @@ app.get('/quote', (req, res) => {
     }
 
     const wanted = tag.trim().toLowerCase();
-    const matches = loadQuotes().filter((quote) => {
-        return quote.tags.some((t) => t.toLowerCase() === wanted)
-    })
+    const matches = loadQuotes().filter((quote) => quote.tags.includes(wanted))
 
     if (matches.length == 0) {
         return res.status(404).json({
@@ -47,8 +65,7 @@ app.get('/tags', (req, res) => {
     const counts = {};
 
     for (const quote of loadQuotes()) {
-        for (const t of quote.tags) {
-            const name = t.toLowerCase();
+        for (const name of quote.tags) {
             counts[name] = (counts[name] || 0) + 1;
         }
     }
@@ -58,6 +75,21 @@ app.get('/tags', (req, res) => {
     })
 
     res.status(200).json({ tags })
+});
+
+// Any other route
+app.use((req, res) => {
+    res.status(404).json({
+        error: 'route not found'
+    })
+});
+
+app.use((err, req, res, next) => {
+    console.error('Could not load quotes.json:', err.message)
+
+    res.status(500).json({
+        error: 'quote data could not be loaded'
+    })
 });
 
 app.listen(PORT, () => {
