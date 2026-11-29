@@ -1,0 +1,42 @@
+[
+    {
+        "text": "The only way to do great work is to love what you do.",
+        "author": "Steve Jobs",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "You miss 100% of the shots you don't take.",
+        "author": "Wayne Gretzky",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "Nothing will work unless you do.",
+        "author": "Maya Angelou",
+        "tags": ["motivation", "productivity"]
+    },
+    {
+        "text": "A journey of a thousand miles begins with a single step.",
+        "author": "Lao Tzu",
+        "tags": ["motivation", "perseverance"]
+    },
+    {
+        "text": "The best way out is always through.",
+        "author": "Robert Frost",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Fall seven times, stand up eight.",
+        "author": "Japanese Proverb",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Well done is better than well said.",
+        "author": "Benjamin Franklin",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "The beautiful thing about learning is that nobody can take it away from you.",
+        "author": "B.B. King",
+        "tags": ["learning"]
+    }
+]
