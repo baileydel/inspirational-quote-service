@@ -13,6 +13,36 @@ function loadQuotes() {
     return JSON.parse(raw);
 }
 
+// GET /quote?tag=motivation
+app.get('/quote', (req, res) => {
+    const tag = req.query.tag;
+
+    if (typeof tag !== 'string' || tag.trim() === '') {
+        return res.status(400).json({
+            error: 'tag is required'
+        })
+    }
+
+    const wanted = tag.trim().toLowerCase();
+    const matches = loadQuotes().filter((quote) => {
+        return quote.tags.some((t) => t.toLowerCase() === wanted)
+    })
+
+    if (matches.length == 0) {
+        return res.status(404).json({
+            error: 'tag not found'
+        })
+    }
+
+    const picked = matches[Math.floor(Math.random() * matches.length)];
+
+    res.status(200).json({
+        tag: wanted,
+        quote: picked.text,
+        author: picked.author
+    })
+});
+
 app.listen(PORT, () => {
     console.log(`Server on http://localhost:${PORT}`)
 });
