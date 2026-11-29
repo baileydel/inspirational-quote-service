@@ -43,6 +43,23 @@ app.get('/quote', (req, res) => {
     })
 });
 
+app.get('/tags', (req, res) => {
+    const counts = {};
+
+    for (const quote of loadQuotes()) {
+        for (const t of quote.tags) {
+            const name = t.toLowerCase();
+            counts[name] = (counts[name] || 0) + 1;
+        }
+    }
+
+    const tags = Object.keys(counts).sort().map((name) => {
+        return { tag: name, count: counts[name] }
+    })
+
+    res.status(200).json({ tags })
+});
+
 app.listen(PORT, () => {
     console.log(`Server on http://localhost:${PORT}`)
 });
