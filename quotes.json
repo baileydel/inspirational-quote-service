@@ -7,7 +7,7 @@
     {
         "text": "You miss 100% of the shots you don't take.",
         "author": "Wayne Gretzky",
-        "tags": ["motivation"]
+        "tags": ["motivation", "courage"]
     },
     {
         "text": "Nothing will work unless you do.",
@@ -30,6 +30,122 @@
         "tags": ["motivation", "perseverance"]
     },
     {
+        "text": "Whether you think you can, or you think you can't, you're right.",
+        "author": "Henry Ford",
+        "tags": ["motivation", "confidence"]
+    },
+    {
+        "text": "The way to get started is to quit talking and begin doing.",
+        "author": "Walt Disney",
+        "tags": ["motivation", "productivity"]
+    },
+    {
+        "text": "Act as if what you do makes a difference. It does.",
+        "author": "William James",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "What you do today can improve all your tomorrows.",
+        "author": "Ralph Marston",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "Start where you are. Use what you have. Do what you can.",
+        "author": "Arthur Ashe",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "Either you run the day or the day runs you.",
+        "author": "Jim Rohn",
+        "tags": ["motivation", "planning"]
+    },
+    {
+        "text": "Don't watch the clock; do what it does. Keep going.",
+        "author": "Sam Levenson",
+        "tags": ["motivation", "perseverance"]
+    },
+    {
+        "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+        "author": "Will Durant",
+        "tags": ["motivation", "productivity"]
+    },
+    {
+        "text": "Well begun is half done.",
+        "author": "Aristotle",
+        "tags": ["motivation", "planning"]
+    },
+    {
+        "text": "The only limit to our realization of tomorrow will be our doubts of today.",
+        "author": "Franklin D. Roosevelt",
+        "tags": ["motivation", "confidence"]
+    },
+    {
+        "text": "Dream big and dare to fail.",
+        "author": "Norman Vaughan",
+        "tags": ["motivation", "courage"]
+    },
+    {
+        "text": "I never dreamed about success. I worked for it.",
+        "author": "Estee Lauder",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "There are no shortcuts to any place worth going.",
+        "author": "Beverly Sills",
+        "tags": ["motivation", "perseverance"]
+    },
+    {
+        "text": "If opportunity doesn't knock, build a door.",
+        "author": "Milton Berle",
+        "tags": ["motivation", "creativity"]
+    },
+    {
+        "text": "Things do not happen. Things are made to happen.",
+        "author": "John F. Kennedy",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "Make each day your masterpiece.",
+        "author": "John Wooden",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "Don't let what you cannot do interfere with what you can do.",
+        "author": "John Wooden",
+        "tags": ["motivation", "confidence"]
+    },
+    {
+        "text": "All we have to decide is what to do with the time that is given us.",
+        "author": "J.R.R. Tolkien",
+        "tags": ["motivation", "focus"]
+    },
+    {
+        "text": "Don't count the days, make the days count.",
+        "author": "Muhammad Ali",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "You don't have to be great to start, but you have to start to be great.",
+        "author": "Zig Ziglar",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "The best time to plant a tree was 20 years ago. The second best time is now.",
+        "author": "Chinese Proverb",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "A year from now you may wish you had started today.",
+        "author": "Karen Lamb",
+        "tags": ["motivation"]
+    },
+    {
+        "text": "The bad news is time flies. The good news is you're the pilot.",
+        "author": "Michael Altshuler",
+        "tags": ["focus", "motivation"]
+    },
+
+    {
         "text": "The best way out is always through.",
         "author": "Robert Frost",
         "tags": ["perseverance"]
@@ -50,6 +166,97 @@
         "tags": ["perseverance"]
     },
     {
+        "text": "Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time.",
+        "author": "Thomas Edison",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "I have not failed. I've just found 10,000 ways that won't work.",
+        "author": "Thomas Edison",
+        "tags": ["perseverance", "learning"]
+    },
+    {
+        "text": "Many of life's failures are people who did not realize how close they were to success when they gave up.",
+        "author": "Thomas Edison",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Perseverance is not a long race; it is many short races one after the other.",
+        "author": "Walter Elliot",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "It's not that I'm so smart, it's just that I stay with problems longer.",
+        "author": "Albert Einstein",
+        "tags": ["perseverance", "learning"]
+    },
+    {
+        "text": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
+        "author": "Samuel Beckett",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "The man who moves a mountain begins by carrying away small stones.",
+        "author": "Chinese Proverb",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "I've failed over and over and over again in my life. And that is why I succeed.",
+        "author": "Michael Jordan",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "You may encounter many defeats, but you must not be defeated.",
+        "author": "Maya Angelou",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "A river cuts through rock, not because of its power, but because of its persistence.",
+        "author": "Jim Watkins",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Strength does not come from winning. Your struggles develop your strengths.",
+        "author": "Arnold Schwarzenegger",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "The difference between ordinary and extraordinary is that little extra.",
+        "author": "Jimmy Johnson",
+        "tags": ["perseverance", "motivation"]
+    },
+    {
+        "text": "He who has a why to live can bear almost any how.",
+        "author": "Friedrich Nietzsche",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "That which does not kill us makes us stronger.",
+        "author": "Friedrich Nietzsche",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Nothing in this world can take the place of persistence.",
+        "author": "Calvin Coolidge",
+        "tags": ["perseverance"]
+    },
+    {
+        "text": "Hard work beats talent when talent doesn't work hard.",
+        "author": "Tim Notke",
+        "tags": ["perseverance", "motivation"]
+    },
+    {
+        "text": "It's not the load that breaks you down, it's the way you carry it.",
+        "author": "Lou Holtz",
+        "tags": ["perseverance", "rest"]
+    },
+    {
+        "text": "Great things are done by a series of small things brought together.",
+        "author": "Vincent van Gogh",
+        "tags": ["perseverance", "teamwork"]
+    },
+
+    {
         "text": "Well done is better than well said.",
         "author": "Benjamin Franklin",
         "tags": ["productivity"]
@@ -58,6 +265,11 @@
         "text": "Lost time is never found again.",
         "author": "Benjamin Franklin",
         "tags": ["productivity", "focus"]
+    },
+    {
+        "text": "Either write something worth reading or do something worth writing.",
+        "author": "Benjamin Franklin",
+        "tags": ["productivity", "motivation"]
     },
     {
         "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
@@ -70,10 +282,168 @@
         "tags": ["productivity", "focus"]
     },
     {
-        "text": "The bad news is time flies. The good news is you're the pilot.",
-        "author": "Michael Altshuler",
-        "tags": ["focus", "motivation"]
+        "text": "Done is better than perfect.",
+        "author": "Sheryl Sandberg",
+        "tags": ["productivity"]
     },
+    {
+        "text": "It's the job that's never started as takes longest to finish.",
+        "author": "J.R.R. Tolkien",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Amateurs sit and wait for inspiration, the rest of us just get up and go to work.",
+        "author": "Stephen King",
+        "tags": ["productivity", "creativity"]
+    },
+    {
+        "text": "You can do anything, but not everything.",
+        "author": "David Allen",
+        "tags": ["productivity", "focus"]
+    },
+    {
+        "text": "Your mind is for having ideas, not holding them.",
+        "author": "David Allen",
+        "tags": ["productivity", "planning"]
+    },
+    {
+        "text": "Until we can manage time, we can manage nothing else.",
+        "author": "Peter Drucker",
+        "tags": ["productivity", "planning"]
+    },
+    {
+        "text": "There is nothing so useless as doing efficiently that which should not be done at all.",
+        "author": "Peter Drucker",
+        "tags": ["productivity", "focus"]
+    },
+    {
+        "text": "Efficiency is doing things right; effectiveness is doing the right things.",
+        "author": "Peter Drucker",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Never put off till tomorrow what you can do today.",
+        "author": "Thomas Jefferson",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Do the hard jobs first. The easy jobs will take care of themselves.",
+        "author": "Dale Carnegie",
+        "tags": ["productivity", "planning"]
+    },
+    {
+        "text": "If you spend too much time thinking about a thing, you'll never get it done.",
+        "author": "Bruce Lee",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Productivity is never an accident. It is always the result of a commitment to excellence, intelligent planning, and focused effort.",
+        "author": "Paul J. Meyer",
+        "tags": ["productivity", "planning"]
+    },
+    {
+        "text": "Time is what we want most, but what we use worst.",
+        "author": "William Penn",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Tomorrow is often the busiest day of the week.",
+        "author": "Spanish Proverb",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Procrastination is the thief of time.",
+        "author": "Edward Young",
+        "tags": ["productivity"]
+    },
+    {
+        "text": "Simplicity boils down to two steps: identify the essential, eliminate the rest.",
+        "author": "Leo Babauta",
+        "tags": ["productivity", "focus"]
+    },
+
+    {
+        "text": "The key is not to prioritize what's on your schedule, but to schedule your priorities.",
+        "author": "Stephen Covey",
+        "tags": ["planning", "productivity"]
+    },
+    {
+        "text": "Plans are worthless, but planning is everything.",
+        "author": "Dwight D. Eisenhower",
+        "tags": ["planning"]
+    },
+    {
+        "text": "What is important is seldom urgent and what is urgent is seldom important.",
+        "author": "Dwight D. Eisenhower",
+        "tags": ["planning", "focus"]
+    },
+    {
+        "text": "Failing to prepare is preparing to fail.",
+        "author": "John Wooden",
+        "tags": ["planning"]
+    },
+    {
+        "text": "Lack of direction, not lack of time, is the problem. We all have twenty-four hour days.",
+        "author": "Zig Ziglar",
+        "tags": ["planning", "focus"]
+    },
+
+    {
+        "text": "It is not enough to be busy; so are the ants. The question is: what are we busy about?",
+        "author": "Henry David Thoreau",
+        "tags": ["focus"]
+    },
+    {
+        "text": "The successful warrior is the average man, with laser-like focus.",
+        "author": "Bruce Lee",
+        "tags": ["focus"]
+    },
+    {
+        "text": "It's not the daily increase but daily decrease. Hack away at the unessential.",
+        "author": "Bruce Lee",
+        "tags": ["focus"]
+    },
+    {
+        "text": "Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to a focus.",
+        "author": "Alexander Graham Bell",
+        "tags": ["focus"]
+    },
+    {
+        "text": "Where focus goes, energy flows.",
+        "author": "Tony Robbins",
+        "tags": ["focus"]
+    },
+    {
+        "text": "You can't depend on your eyes when your imagination is out of focus.",
+        "author": "Mark Twain",
+        "tags": ["focus", "creativity"]
+    },
+    {
+        "text": "The main thing is to keep the main thing the main thing.",
+        "author": "Stephen Covey",
+        "tags": ["focus"]
+    },
+    {
+        "text": "To do two things at once is to do neither.",
+        "author": "Publilius Syrus",
+        "tags": ["focus"]
+    },
+    {
+        "text": "The ability to simplify means to eliminate the unnecessary so that the necessary may speak.",
+        "author": "Hans Hofmann",
+        "tags": ["focus"]
+    },
+    {
+        "text": "Deciding what not to do is as important as deciding what to do.",
+        "author": "Steve Jobs",
+        "tags": ["focus", "planning"]
+    },
+    {
+        "text": "Focus means saying no to the hundred other good ideas that there are.",
+        "author": "Steve Jobs",
+        "tags": ["focus"]
+    },
+
     {
         "text": "The beautiful thing about learning is that nobody can take it away from you.",
         "author": "B.B. King",
@@ -85,10 +455,274 @@
         "tags": ["learning"]
     },
     {
+        "text": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+        "author": "Dr. Seuss",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Education is the most powerful weapon which you can use to change the world.",
+        "author": "Nelson Mandela",
+        "tags": ["learning"]
+    },
+    {
+        "text": "The expert in anything was once a beginner.",
+        "author": "Helen Hayes",
+        "tags": ["learning", "confidence"]
+    },
+    {
+        "text": "Anyone who has never made a mistake has never tried anything new.",
+        "author": "Albert Einstein",
+        "tags": ["learning", "courage"]
+    },
+    {
+        "text": "I have no special talent. I am only passionately curious.",
+        "author": "Albert Einstein",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Wisdom is not a product of schooling but of the lifelong attempt to acquire it.",
+        "author": "Albert Einstein",
+        "tags": ["learning"]
+    },
+    {
+        "text": "The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.",
+        "author": "Brian Herbert",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Learning never exhausts the mind.",
+        "author": "Leonardo da Vinci",
+        "tags": ["learning"]
+    },
+    {
+        "text": "The only true wisdom is in knowing you know nothing.",
+        "author": "Socrates",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Develop a passion for learning. If you do, you will never cease to grow.",
+        "author": "Anthony J. D'Angelo",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Mistakes are the portals of discovery.",
+        "author": "James Joyce",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Study hard what interests you the most in the most undisciplined, irreverent and original manner possible.",
+        "author": "Richard Feynman",
+        "tags": ["learning"]
+    },
+    {
+        "text": "What I cannot create, I do not understand.",
+        "author": "Richard Feynman",
+        "tags": ["learning", "creativity"]
+    },
+    {
+        "text": "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
+        "author": "Richard Feynman",
+        "tags": ["learning"]
+    },
+    {
+        "text": "In learning you will teach, and in teaching you will learn.",
+        "author": "Phil Collins",
+        "tags": ["learning", "teamwork"]
+    },
+    {
+        "text": "The roots of education are bitter, but the fruit is sweet.",
+        "author": "Aristotle",
+        "tags": ["learning", "perseverance"]
+    },
+    {
+        "text": "Absorb what is useful, discard what is not, add what is uniquely your own.",
+        "author": "Bruce Lee",
+        "tags": ["learning"]
+    },
+    {
+        "text": "Nothing in life is to be feared, it is only to be understood.",
+        "author": "Marie Curie",
+        "tags": ["learning", "courage"]
+    },
+
+    {
+        "text": "The only thing we have to fear is fear itself.",
+        "author": "Franklin D. Roosevelt",
+        "tags": ["courage"]
+    },
+    {
+        "text": "Courage is resistance to fear, mastery of fear, not absence of fear.",
+        "author": "Mark Twain",
+        "tags": ["courage"]
+    },
+    {
+        "text": "You gain strength, courage, and confidence by every experience in which you really stop to look fear in the face.",
+        "author": "Eleanor Roosevelt",
+        "tags": ["courage", "confidence"]
+    },
+    {
+        "text": "I learned that courage was not the absence of fear, but the triumph over it.",
+        "author": "Nelson Mandela",
+        "tags": ["courage"]
+    },
+    {
+        "text": "Life shrinks or expands in proportion to one's courage.",
+        "author": "Anais Nin",
+        "tags": ["courage"]
+    },
+    {
+        "text": "It takes courage to grow up and become who you really are.",
+        "author": "E.E. Cummings",
+        "tags": ["courage", "confidence"]
+    },
+    {
+        "text": "Courage is being scared to death, but saddling up anyway.",
+        "author": "John Wayne",
+        "tags": ["courage"]
+    },
+    {
+        "text": "He who is not courageous enough to take risks will accomplish nothing in life.",
+        "author": "Muhammad Ali",
+        "tags": ["courage"]
+    },
+    {
+        "text": "Only those who dare to fail greatly can ever achieve greatly.",
+        "author": "Robert F. Kennedy",
+        "tags": ["courage"]
+    },
+    {
+        "text": "Fortune favors the bold.",
+        "author": "Virgil",
+        "tags": ["courage"]
+    },
+    {
+        "text": "The time is always right to do what is right.",
+        "author": "Martin Luther King Jr.",
+        "tags": ["courage"]
+    },
+    {
+        "text": "Courage doesn't always roar. Sometimes courage is the quiet voice at the end of the day saying, 'I will try again tomorrow.'",
+        "author": "Mary Anne Radmacher",
+        "tags": ["courage", "perseverance"]
+    },
+    {
+        "text": "No one can make you feel inferior without your consent.",
+        "author": "Eleanor Roosevelt",
+        "tags": ["confidence"]
+    },
+
+    {
         "text": "You can't use up creativity. The more you use, the more you have.",
         "author": "Maya Angelou",
-        "tags": ["learning", "motivation"]
+        "tags": ["creativity", "motivation"]
     },
+    {
+        "text": "Imagination is more important than knowledge.",
+        "author": "Albert Einstein",
+        "tags": ["creativity"]
+    },
+    {
+        "text": "Every child is an artist. The problem is how to remain an artist once we grow up.",
+        "author": "Pablo Picasso",
+        "tags": ["creativity"]
+    },
+    {
+        "text": "Inspiration exists, but it has to find you working.",
+        "author": "Pablo Picasso",
+        "tags": ["creativity", "productivity"]
+    },
+    {
+        "text": "Creativity takes courage.",
+        "author": "Henri Matisse",
+        "tags": ["creativity", "courage"]
+    },
+    {
+        "text": "You can't wait for inspiration. You have to go after it with a club.",
+        "author": "Jack London",
+        "tags": ["creativity", "motivation"]
+    },
+    {
+        "text": "Have no fear of perfection, you'll never reach it.",
+        "author": "Salvador Dali",
+        "tags": ["creativity", "confidence"]
+    },
+    {
+        "text": "To live a creative life, we must lose our fear of being wrong.",
+        "author": "Joseph Chilton Pearce",
+        "tags": ["creativity", "courage"]
+    },
+    {
+        "text": "Creativity is just connecting things.",
+        "author": "Steve Jobs",
+        "tags": ["creativity"]
+    },
+    {
+        "text": "If you hear a voice within you say you cannot paint, then by all means paint and that voice will be silenced.",
+        "author": "Vincent van Gogh",
+        "tags": ["creativity", "confidence"]
+    },
+    {
+        "text": "The best way to have a good idea is to have a lot of ideas.",
+        "author": "Linus Pauling",
+        "tags": ["creativity"]
+    },
+    {
+        "text": "The best way to predict the future is to invent it.",
+        "author": "Alan Kay",
+        "tags": ["creativity", "coding"]
+    },
+
+    {
+        "text": "Alone we can do so little; together we can do so much.",
+        "author": "Helen Keller",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "If I have seen further, it is by standing on the shoulders of giants.",
+        "author": "Isaac Newton",
+        "tags": ["teamwork", "learning"]
+    },
+    {
+        "text": "Coming together is a beginning, staying together is progress, and working together is success.",
+        "author": "Henry Ford",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "Talent wins games, but teamwork and intelligence win championships.",
+        "author": "Michael Jordan",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "If you want to go fast, go alone. If you want to go far, go together.",
+        "author": "African Proverb",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "None of us is as smart as all of us.",
+        "author": "Ken Blanchard",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "The strength of the team is each individual member. The strength of each member is the team.",
+        "author": "Phil Jackson",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "Great things in business are never done by one person. They're done by a team of people.",
+        "author": "Steve Jobs",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "It is amazing what you can accomplish if you do not care who gets the credit.",
+        "author": "Harry S. Truman",
+        "tags": ["teamwork"]
+    },
+    {
+        "text": "Many hands make light work.",
+        "author": "John Heywood",
+        "tags": ["teamwork"]
+    },
+
     {
         "text": "Almost everything will work again if you unplug it for a few minutes, including you.",
         "author": "Anne Lamott",
@@ -98,5 +732,101 @@
         "text": "Rest is not idleness.",
         "author": "John Lubbock",
         "tags": ["rest"]
+    },
+    {
+        "text": "Take rest; a field that has rested gives a bountiful crop.",
+        "author": "Ovid",
+        "tags": ["rest"]
+    },
+    {
+        "text": "Sometimes the most productive thing you can do is relax.",
+        "author": "Mark Black",
+        "tags": ["rest", "productivity"]
+    },
+    {
+        "text": "There is virtue in work and there is virtue in rest. Use both and overlook neither.",
+        "author": "Alan Cohen",
+        "tags": ["rest"]
+    },
+    {
+        "text": "Your calm mind is the ultimate weapon against your challenges. So relax.",
+        "author": "Bryant McGill",
+        "tags": ["rest", "focus"]
+    },
+    {
+        "text": "Rest when you're weary. Refresh and renew yourself, your body, your mind, your spirit. Then get back to work.",
+        "author": "Ralph Marston",
+        "tags": ["rest"]
+    },
+    {
+        "text": "Tension is who you think you should be. Relaxation is who you are.",
+        "author": "Chinese Proverb",
+        "tags": ["rest"]
+    },
+    {
+        "text": "The time to relax is when you don't have time for it.",
+        "author": "Sydney J. Harris",
+        "tags": ["rest"]
+    },
+    {
+        "text": "He that can take rest is greater than he that can take cities.",
+        "author": "Benjamin Franklin",
+        "tags": ["rest"]
+    },
+    {
+        "text": "A good laugh and a long sleep are the best cures in the doctor's book.",
+        "author": "Irish Proverb",
+        "tags": ["rest"]
+    },
+    {
+        "text": "Time you enjoy wasting is not wasted time.",
+        "author": "Marthe Troly-Curtin",
+        "tags": ["rest"]
+    },
+
+    {
+        "text": "Talk is cheap. Show me the code.",
+        "author": "Linus Torvalds",
+        "tags": ["coding"]
+    },
+    {
+        "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
+        "author": "Harold Abelson",
+        "tags": ["coding"]
+    },
+    {
+        "text": "Simplicity is prerequisite for reliability.",
+        "author": "Edsger W. Dijkstra",
+        "tags": ["coding"]
+    },
+    {
+        "text": "Make it work, make it right, make it fast.",
+        "author": "Kent Beck",
+        "tags": ["coding", "productivity"]
+    },
+    {
+        "text": "First, solve the problem. Then, write the code.",
+        "author": "John Johnson",
+        "tags": ["coding", "planning"]
+    },
+    {
+        "text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+        "author": "Martin Fowler",
+        "tags": ["coding"]
+    },
+    {
+        "text": "The most dangerous phrase in the language is, 'We've always done it this way.'",
+        "author": "Grace Hopper",
+        "tags": ["coding", "creativity"]
+    },
+    {
+        "text": "Controlling complexity is the essence of computer programming.",
+        "author": "Brian Kernighan",
+        "tags": ["coding"]
+    },
+    {
+        "text": "The function of good software is to make the complex appear to be simple.",
+        "author": "Grady Booch",
+        "tags": ["coding"]
     }
 ]
